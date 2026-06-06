@@ -1,4 +1,8 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://jcm.xiam.li/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'hewwo jcm :3'
 theme = 'ananke'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
