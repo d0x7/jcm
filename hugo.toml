@@ -1,8 +1,0 @@
-baseURL = 'https://jcm.xiam.li/'
-locale = 'en-us'
-title = 'hewwo jcm :3'
-theme = 'ananke'
-
-[caches]
-  [caches.images]
-    dir = ':cacheDir/images'
